@@ -1,0 +1,64 @@
+{
+  "name": "azion-astro.azion.app",
+  "bucket": "astroazionapp",
+  "preset": "astro",
+  "env": "production",
+  "prefix": "20260331194152",
+  "rotate-prefix": true,
+  "not-first-run": true,
+  "function": {
+    "id": 51957,
+    "name": "__DEFAULT__",
+    "file": ".edge/worker.js",
+    "args": "azion/args.json",
+    "instance-id": 46613,
+    "instance-name": "__DEFAULT__",
+    "cache-id": 0
+  },
+  "application": {
+    "id": 1774987746,
+    "name": "__DEFAULT__"
+  },
+  "domain": {
+    "id": 1774982429,
+    "name": "azion-astro.azion.app",
+    "domain_name": "pzmldjl05h.map.azionedge.net",
+    "url": "https://pzmldjl05h.map.azionedge.net"
+  },
+  "rt-purge": {
+    "purge_on_publish": true
+  },
+  "origin": [
+    {
+      "origin-id": 257359,
+      "origin-key": "af692bcf-c484-401f-829d-be8f7e42afc0",
+      "name": "origin-storage-default"
+    }
+  ],
+  "rules-engine": {
+    "created": false,
+    "rules": [
+      {
+        "id": 533434,
+        "name": "Set Storage Origin for All Requests",
+        "phase": "request"
+      },
+      {
+        "id": 533435,
+        "name": "Deliver Static Assets",
+        "phase": "request"
+      },
+      {
+        "id": 533436,
+        "name": "Redirect to index.html",
+        "phase": "request"
+      },
+      {
+        "id": 533437,
+        "name": "Redirect to index.html for Subpaths",
+        "phase": "request"
+      }
+    ]
+  },
+  "cache-settings": []
+}
